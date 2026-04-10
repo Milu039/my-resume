@@ -1,0 +1,11 @@
+{
+  "routes": {
+    "/my-resume": {},
+    "/my-resume/certification": {},
+    "/my-resume/education": {},
+    "/my-resume/personal": {},
+    "/my-resume/project": {},
+    "/my-resume/skill": {},
+    "/my-resume/work": {}
+  }
+}
